@@ -28,7 +28,7 @@
     };
 
     const handleResumeClick = () => {
-      window.open("../source/Resume.pdf", "_blank");
+      window.open("/Resume.pdf", "_blank");
     };
 
     // Date Formatting
